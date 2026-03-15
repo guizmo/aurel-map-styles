@@ -1,0 +1,29 @@
+{
+  "version": 8,
+  "name": "Rando Terrain Online",
+  "center": [
+    2.35,
+    48.85
+  ],
+  "zoom": 10,
+  "sources": {
+    "terrain": {
+      "type": "raster",
+      "tiles": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}"
+      ],
+      "tileSize": 256,
+      "maxzoom": 18
+    }
+  },
+  "layers": [
+    {
+      "id": "terrain",
+      "type": "raster",
+      "source": "terrain",
+      "paint": {
+        "raster-opacity": 1
+      }
+    }
+  ]
+}

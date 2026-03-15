@@ -1,0 +1,19 @@
+{
+  "version": 8,
+  "name": "Rando Prod Offline",
+  "center": [
+    2.35,
+    48.85
+  ],
+  "zoom": 10,
+  "sources": {},
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#eef2e6"
+      }
+    }
+  ]
+}
